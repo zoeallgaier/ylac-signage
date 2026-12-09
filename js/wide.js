@@ -90,13 +90,16 @@
 		}
 
 		// Alumni spotlights: the circle stays, the person changes
-		if (sp && sp.items.length) {
+		// A spotlight waits off screen until it has a photo
+		var spItems = sp ? sp.items.filter(function (o) { return o.photo && o.photo.src; }) : [];
+		if (spItems.length) {
 			nav.push(['spotlights', sp.nav]);
-			chapter('spotlights', 'white', circle(sp.items.map(function (o) { return o.photo; }), 'sp-photo') +
-				sp.items.map(function (o, i) {
+			chapter('spotlights', 'white', circle(spItems.map(function (o) { return o.photo; }), 'sp-photo') +
+				spItems.map(function (o, i) {
 					add('spotlights', i, o.seconds || sp.seconds, 'white');
 					return '<article class="full slide" data-i="' + i + '" aria-label="Alumni Spotlight: ' + esc(o.name) + '">' +
 						'<div class="col sp-text">' +
+							((o.eyebrow || sp.eyebrow) ? '<p class="d sp-eyebrow rise">' + esc(o.eyebrow || sp.eyebrow) + '</p>' : '') +
 							'<h2 class="d display rise">' + nameYear(o.name, o.year) + '</h2>' +
 							(o.major ? '<p class="body sp-major rise r2">' + esc(o.major) + '</p>' : '') +
 							(o.honor ? '<p class="d sp-honor rise r2">' + esc(o.honor) + '</p>' : '') +
@@ -183,6 +186,7 @@
 				return '<li data-ch="' + c[0] + '">' + esc(c[1]) + '<i class="bar"></i><i class="fill"></i></li>';
 			}).join('') + '</ul></div>' + html;
 
+		fitSpotlights();
 		cur = -1;
 		var start = 0, at = params.get('scene');
 		if (at) {   // ?scene=timeline or ?scene=timeline:5 (or a number)
@@ -191,6 +195,15 @@
 			if (/^\d+$/.test(at)) start = Math.min(+at, scenes.length - 1);
 		}
 		show(start);
+	}
+
+	// A long spotlight steps its name down to the title size so everything fits the column
+	function fitSpotlights() {
+		$$('.sp-text').forEach(function (col) {
+			function h() { var k = col.children, z = k[k.length - 1]; return z.offsetTop + z.offsetHeight - k[0].offsetTop; }
+			if (h() > col.offsetHeight) col.classList.add('tight');
+			if (h() > col.offsetHeight) col.classList.add('tighter');
+		});
 	}
 
 	/* ---------- Loading just ahead ---------- */
