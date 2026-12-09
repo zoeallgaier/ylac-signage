@@ -13,7 +13,7 @@
     "nav": "Alumni Spotlights",
     "eyebrow": "Meet This Forever Wolverine",
     "seconds": 16,
-    "_how": "A spotlight shows only once it has a photo. \"eyebrow\" on a spotlight replaces the one above (for couples). \"citation\" replaces the Name ’YY, Major line when it needs writing out.",
+    "_how": "A spotlight without a photo shows the alum's initials in the circle until one is added. \"eyebrow\" on a spotlight replaces the one above (for couples). \"citation\" replaces the Name ’YY, Major line when it needs writing out.",
     "items": [
       {
         "eyebrow": "Meet These Forever Wolverines",
@@ -42,7 +42,7 @@
         "text": "Akwasi traded his track spikes for a skeleton sled and made history in 2018 as Ghana’s first Olympic skeleton athlete.",
         "photo": null,
         "qr": null,
-        "_note": "Hidden until a photo is added."
+        "_note": "Shows initials until a photo is added."
       },
       {
         "name": "Shaun Johnson",
@@ -50,9 +50,12 @@
         "major": "Business Management",
         "honor": "From Viral Videos to Sold-Out Shows",
         "text": "Shaun turned the everyday humor of The Johnson Files, the comedy channel he created with his wife, Nicole, into a career performing stand-up and improv across the country.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-shaun-johnson.jpg",
+          "alt": "Shaun Johnson speaking into a microphone on stage"
+        },
         "qr": null,
-        "_note": "Hidden until a photo is added."
+        "_note": "Photo is from the 2026 Working Parents Conference; Zoe to confirm it is Shaun."
       },
       {
         "name": "Kiana McAllister",
@@ -115,7 +118,7 @@
         "text": "Macote interned at the United Nations while studying at UVU. Back home in Guinea-Bissau, he worked to improve public education and strengthen the economy.",
         "photo": null,
         "qr": null,
-        "_note": "Hidden until a photo is added."
+        "_note": "Shows initials until a photo is added."
       },
       {
         "name": "Kenidee Cragun",
@@ -125,7 +128,7 @@
         "text": "Kenidee won six national titles with the Wolverines. Now she brings that same energy to game nights for the Utah Jazz and Utah Mammoth.",
         "photo": null,
         "qr": null,
-        "_note": "Hidden until a photo is added."
+        "_note": "Shows initials until a photo is added."
       },
       {
         "name": "Julie Hafen",
@@ -139,7 +142,7 @@
           "url": "https://www.uvu.edu/aviation/flyuvu/alumni-julie-hafen.html",
           "short": "uvu.edu/aviation"
         },
-        "_note": "Hidden until a photo is added."
+        "_note": "Shows initials until a photo is added."
       },
       {
         "name": "Roe’e Levy",
@@ -149,7 +152,7 @@
         "text": "Roe’e co-founded Vessel Kitchen in Park City with a simple idea: make scratch-made meals an easy everyday option. He brought that idea back to his college town with a location in Orem.",
         "photo": null,
         "qr": null,
-        "_note": "Hidden until a photo is added. Waiting on photos."
+        "_note": "Shows initials until a photo is added. Waiting on photos."
       },
       {
         "name": "Dez Walker",
@@ -159,7 +162,7 @@
         "text": "Dez has taken the Hale stage in A Christmas Carol, Once on This Island, and more. The curtain’s just gone up on his theatre career.",
         "photo": null,
         "qr": null,
-        "_note": "Hidden until a photo is added. Waiting for Dez’s permission."
+        "_note": "Shows initials until a photo is added. Waiting for Dez’s permission."
       }
     ]
   },
