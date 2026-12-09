@@ -121,15 +121,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- Alumni spotlights ---------- */
 .sp-photo { left: 300px; top: 420px; }
 .sp-text { left: 2000px; width: 1648px; }
-.sp-eyebrow { margin-bottom: 40px; font-size: 48px; line-height: 1; color: var(--accent); }
+/* Spotlight type, one step per level: kicker (small) · headline (title) · citation (label) · story (body) */
+.sp-kicker { font-size: 48px; line-height: 1; color: var(--accent); }
+.sp-head { margin-top: 40px; font-size: 150px; line-height: .98; }
+.sp-cite { margin-top: 48px; font-size: 68px; line-height: 1.2; }
 .sp-year { white-space: nowrap; }
-.sp-major { margin-top: 44px; }
-.sp-honor { margin-top: 16px; font-size: 84px; line-height: 1.05; color: var(--accent); }
-.sp-body { margin-top: 64px; }
+.sp-body { margin-top: 40px; }
 .sp-text .cta { margin-top: 96px; }
 .sp-text > * { -webkit-flex-shrink: 0; flex-shrink: 0; }
-.sp-text.tight .display { font-size: 150px; line-height: .95; }
-.sp-text.tighter .sp-body { margin-top: 44px; }
+.sp-text.tight .sp-head { font-size: 120px; }
 .sp-text.tighter .cta { margin-top: 56px; }
 
 /* ---------- Timeline ---------- */

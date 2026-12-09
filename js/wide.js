@@ -59,6 +59,12 @@
 			'<i class="sh sh-sq1"></i><i class="sh sh-sq2"></i></div>';
 	}
 
+	// "Name ’YY, Major" on one line, or the citation written out (for couples)
+	function cite(o) {
+		if (o.citation) return esc(o.citation);
+		return nameYear(o.name, o.year) + (o.major ? ', ' + esc(o.major) : '');
+	}
+
 	// The last name and class year stay together on one line
 	function nameYear(name, year) {
 		var w = String(name || '').split(' '), last = w.pop();
@@ -99,10 +105,9 @@
 					add('spotlights', i, o.seconds || sp.seconds, 'white');
 					return '<article class="full slide" data-i="' + i + '" aria-label="Alumni Spotlight: ' + esc(o.name) + '">' +
 						'<div class="col sp-text">' +
-							((o.eyebrow || sp.eyebrow) ? '<p class="d sp-eyebrow rise">' + esc(o.eyebrow || sp.eyebrow) + '</p>' : '') +
-							'<h2 class="d display rise">' + nameYear(o.name, o.year) + '</h2>' +
-							(o.major ? '<p class="body sp-major rise r2">' + esc(o.major) + '</p>' : '') +
-							(o.honor ? '<p class="d sp-honor rise r2">' + esc(o.honor) + '</p>' : '') +
+							((o.eyebrow || sp.eyebrow) ? '<p class="d sp-kicker rise">' + esc(o.eyebrow || sp.eyebrow) + '</p>' : '') +
+							(o.honor ? '<h2 class="d sp-head rise">' + esc(o.honor) + '</h2>' : '') +
+							'<p class="d sp-cite rise r2">' + cite(o) + '</p>' +
 							(o.text ? '<p class="body sp-body rise r3">' + esc(o.text) + '</p>' : '') +
 							cta(o.qr, 'rise r5') +
 						'</div></article>';

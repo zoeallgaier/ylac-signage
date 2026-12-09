@@ -13,13 +13,14 @@
     "nav": "Alumni Spotlights",
     "eyebrow": "Meet This Forever Wolverine",
     "seconds": 16,
-    "_how": "A spotlight shows only once it has a photo. \"eyebrow\" on a spotlight replaces the one above (for couples).",
+    "_how": "A spotlight shows only once it has a photo. \"eyebrow\" on a spotlight replaces the one above (for couples). \"citation\" replaces the Name ’YY, Major line when it needs writing out.",
     "items": [
       {
         "eyebrow": "Meet These Forever Wolverines",
         "name": "Ben and LaCol Kjar",
         "year": "’11",
-        "major": "Ben, Business Management · LaCol, Physical Ed and Recreation",
+        "major": "Business Management",
+        "citation": "Ben Kjar ’11, Business Management and LaCol Kjar ’11, Physical Ed and Recreation",
         "honor": "From UVU Athletes to the Big Screen",
         "text": "Ben and LaCol are both UVU alumni and former Wolverine athletes. Born with Crouzon syndrome, Ben defied expectations on the wrestling mat and now shares his story as a motivational speaker and entrepreneur. His journey is featured in the award-winning documentary Standout: The Ben Kjar Story.",
         "photo": {
