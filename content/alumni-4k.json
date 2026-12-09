@@ -1,5 +1,5 @@
 {
-  "_verify": "Carried over from the YLAC Screen After Effects and Illustrator files, trimmed so no line repeats what the screen already shows (name, class year, or the timeline year). Open items: approval of Ben Kjar's draft blurb (see _draft), and the Submit Your Photos link. A link left empty hides its QR code; the Submit Your Photos card stays hidden until its link is in.",
+  "_verify": "Carried over from the YLAC Screen After Effects and Illustrator files, trimmed so no line repeats what the screen already shows (name, class year, or the timeline year). Spotlights come from YLAC Screens Text (Dec. 9, 2026). Open items: photos for the hidden spotlights, and the Submit Your Photos link. A link left empty hides its QR code; the Submit Your Photos card stays hidden until its link is in.",
   "screen": "Alumni 4K",
 
   "welcome": {
@@ -11,44 +11,155 @@
 
   "spotlights": {
     "nav": "Alumni Spotlights",
+    "eyebrow": "Meet This Forever Wolverine",
     "seconds": 16,
+    "_how": "A spotlight shows only once it has a photo. \"eyebrow\" on a spotlight replaces the one above (for couples). \"citation\" replaces the Name ’YY, Major line when it needs writing out.",
     "items": [
       {
-        "name": "Ben Kjar",
+        "eyebrow": "Meet These Forever Wolverines",
+        "name": "Ben and LaCol Kjar",
         "year": "’11",
         "major": "Business Management",
-        "honor": "UVU’s First All-American Wrestler",
-        "_draft": "Blurb and link are a DRAFT pending approval. Sources: uvu.edu/news/2025/standout-movie-ben-kjar-uvu-wrestling.html (unseeded at the 2011 NCAA Championships, finished fourth; inspirational speaker; documentary STANDOUT).",
-        "text": "Ben entered the 2011 NCAA Championships unseeded and finished fourth in the nation. Today he’s an inspirational speaker whose story is told in the documentary STANDOUT.",
-        "photo": { "src": "assets/img/wide/spot-ben-kjar.jpg", "alt": "Ben Kjar in a gray suit with a green UVU scarf on the wrestling mat" },
-        "qr": { "label": "Read Ben’s Story", "url": "https://www.uvu.edu/news/2025/standout-movie-ben-kjar-uvu-wrestling.html", "short": "uvu.edu/news" }
+        "citation": "Ben Kjar ’11, Business Management and LaCol Kjar ’11, Physical Ed and Recreation",
+        "honor": "From UVU Athletes to the Big Screen",
+        "text": "Ben and LaCol are both UVU alumni and former Wolverine athletes. Born with Crouzon syndrome, Ben defied expectations on the wrestling mat and now shares his story as a motivational speaker and entrepreneur. His journey is featured in the award-winning documentary Standout: The Ben Kjar Story.",
+        "photo": {
+          "src": "assets/img/wide/spot-ben-kjar.jpg",
+          "alt": "Ben Kjar in a gray suit with a green UVU scarf on the wrestling mat"
+        },
+        "qr": {
+          "label": "Read Ben’s Story",
+          "url": "https://www.uvu.edu/news/2025/standout-movie-ben-kjar-uvu-wrestling.html",
+          "short": "uvu.edu/news"
+        },
+        "_note": "Photo library: https://uvumarketing.photoshelter.site/library/show/C0000LQXzy_ZvcBc/G00007rgpFrioE8M"
       },
       {
-        "name": "CJ Harrison",
-        "year": "’15",
-        "major": "Woodbury School of Business",
-        "honor": "",
-        "text": "CJ created a thriving career in financial planning. Now he strives to give students the opportunities he had.",
-        "photo": { "src": "assets/img/wide/spot-cj-harrison.jpg", "alt": "CJ Harrison in a light blue pullover in an office" },
-        "qr": { "label": "Read CJ’s Story", "url": "https://engage.uvu.edu/tv-cjharrison?r=qr", "short": "engage.uvu.edu" }
+        "name": "Akwasi Frimpong",
+        "year": "’13",
+        "major": "Business Management",
+        "honor": "From UVU Sprinter to Winter Olympian",
+        "text": "Akwasi traded his track spikes for a skeleton sled and made history in 2018 as Ghana’s first Olympic skeleton athlete.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added."
       },
       {
-        "name": "Jensen Reynolds",
-        "year": "’18",
-        "major": "Woodbury School of Business",
-        "honor": "",
-        "text": "Jensen runs a thriving business making gooey gourmet brownies.",
-        "photo": { "src": "assets/img/wide/spot-jensen-reynolds.jpg", "alt": "Jensen Reynolds piping frosting onto a brownie" },
-        "qr": { "label": "Read Jensen’s Story", "url": "https://engage.uvu.edu/tv-jensenreynolds?r=qr", "short": "engage.uvu.edu" }
+        "name": "Shaun Johnson",
+        "year": "’10",
+        "major": "Business Management",
+        "honor": "From Viral Videos to Sold-Out Shows",
+        "text": "Shaun turned the everyday humor of The Johnson Files, the comedy channel he created with his wife, Nicole, into a career performing stand-up and improv across the country.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added."
       },
       {
-        "name": "Serena Seawolf",
-        "year": "’18",
-        "major": "College of Science",
-        "honor": "",
-        "text": "Serena is a hydrologist for USGS, where she studies the Great Salt Lake and Bear Lake.",
-        "photo": { "src": "assets/img/wide/spot-serena-seawolf.jpg", "alt": "Serena Seawolf smiling in a field with mountains behind her" },
-        "qr": { "label": "Read Serena’s Story", "url": "https://engage.uvu.edu/tv-serenaseawolf?r=qr", "short": "engage.uvu.edu" }
+        "name": "Kiana McAllister",
+        "year": "’20",
+        "major": "Political Science",
+        "honor": "From UVU to Oxford",
+        "text": "While raising three kids, Kiana earned her UVU degree. She went on to present her research on how the Reconstruction Amendments were drafted at Oxford.",
+        "photo": {
+          "src": "assets/img/wide/spot-kiana-mcallister.jpg",
+          "alt": "Kiana McAllister smiling with her arms spread wide on a green couch"
+        },
+        "qr": {
+          "label": "Read Kiana’s Story",
+          "url": "https://www.uvu.edu/news/wolverine-stories/2023/11/2023_11_29_kiana_mcallister_wolverine_stories.html",
+          "short": "uvu.edu/news"
+        }
+      },
+      {
+        "eyebrow": "Meet These Forever Wolverines",
+        "name": "Casey and Chelsea Baugh",
+        "year": "’08",
+        "major": "Elementary Education",
+        "honor": "From the Volleyball Court to Backing Student Startups",
+        "text": "Chelsea and her husband, Casey, give back through UVU’s Chelsea & Casey Baugh Entrepreneurship Institute, helping student entrepreneurs turn their ideas into businesses.",
+        "photo": {
+          "src": "assets/img/wide/spot-chelsea-casey-baugh.jpg",
+          "alt": "Chelsea and Casey Baugh in front of the Chelsea and Casey Baugh Entrepreneurship Institute"
+        },
+        "qr": null
+      },
+      {
+        "name": "Crystal Sedano",
+        "year": "’21",
+        "major": "Elementary Education",
+        "honor": "From First-Gen Student to a Classroom of Her Own",
+        "text": "A high school teacher saw Crystal’s potential, and UVU scholarships helped her become an elementary school teacher. Now she helps her own students see what they’re capable of.",
+        "photo": {
+          "src": "assets/img/wide/spot-crystal-sedano.jpg",
+          "alt": "Crystal Sedano smiling in her elementary school classroom"
+        },
+        "qr": null
+      },
+      {
+        "name": "Megan Johnson",
+        "year": "’08",
+        "major": "Nursing",
+        "honor": "From Cleaning Patient Rooms to Running a Hospital",
+        "text": "Megan helped open Intermountain Health’s Spanish Fork Hospital during the pandemic as its first nursing administrator. Today, she leads it as president and CEO.",
+        "photo": {
+          "src": "assets/img/wide/spot-megan-johnson.jpg",
+          "alt": "A portrait of Megan Johnson"
+        },
+        "qr": null
+      },
+      {
+        "name": "Macote Ambrozio",
+        "year": "’13",
+        "major": "Political Science",
+        "honor": "From a UVU Scholarship to a Seat in Parliament",
+        "text": "Macote interned at the United Nations while studying at UVU. Back home in Guinea-Bissau, he worked to improve public education and strengthen the economy.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added."
+      },
+      {
+        "name": "Kenidee Cragun",
+        "year": "’25",
+        "major": "Exercise Science",
+        "honor": "From UVU Dance Team to the Delta Center",
+        "text": "Kenidee won six national titles with the Wolverines. Now she brings that same energy to game nights for the Utah Jazz and Utah Mammoth.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added."
+      },
+      {
+        "name": "Julie Hafen",
+        "year": "’06",
+        "major": "Aviation Science",
+        "honor": "From a Seat in Class to the Pilot’s Seat",
+        "text": "Julie took her first UVU aviation class before she’d ever boarded a plane. As president of UVU’s Aviation Alumni Chapter, she helped connect aspiring pilots with industry mentors.",
+        "photo": null,
+        "qr": {
+          "label": "Read Julie’s Story",
+          "url": "https://www.uvu.edu/aviation/flyuvu/alumni-julie-hafen.html",
+          "short": "uvu.edu/aviation"
+        },
+        "_note": "Hidden until a photo is added."
+      },
+      {
+        "name": "Roe’e Levy",
+        "year": "’13",
+        "major": "Culinary Arts",
+        "honor": "From Culinary Class to a Park City Favorite",
+        "text": "Roe’e co-founded Vessel Kitchen in Park City with a simple idea: make scratch-made meals an easy everyday option. He brought that idea back to his college town with a location in Orem.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added. Waiting on photos."
+      },
+      {
+        "name": "Dez Walker",
+        "year": "’24",
+        "major": "Theatre Arts",
+        "honor": "From UVU to Hale Center Theater",
+        "text": "Dez has taken the Hale stage in A Christmas Carol, Once on This Island, and more. The curtain’s just gone up on his theatre career.",
+        "photo": null,
+        "qr": null,
+        "_note": "Hidden until a photo is added. Waiting for Dez’s permission."
       }
     ]
   },

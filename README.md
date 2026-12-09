@@ -103,7 +103,7 @@ For each screen:
 A horizontal 3840 × 2160 screen that plays on its own, chapter by chapter, then starts over:
 
 1. **Welcome:** the headline, the alumni count, and a photo.
-2. **Alumni Spotlights:** one alum at a time, with a circle photo, class year, major, story, and a QR code to their story.
+2. **Alumni Spotlights:** one alum (or couple) at a time under "Meet This Forever Wolverine", with a circle photo, class year, major, a From-To headline, their story, and a QR code when there is a story link. A spotlight without a photo stays hidden, and a long one steps its name down a size to fit.
 3. **Our History:** a single timeline track along the bottom. The line fills and the marker glides to each moment, while the year, the sentence, and the photo change above it. The current era is bracketed above the line. It ends on Submit Your Photos.
 4. **Our Campuses:** drone footage of each campus.
 5. **Traditions:** Homecoming, Alumni Awards, the Wolverine Sign, and Instagram.

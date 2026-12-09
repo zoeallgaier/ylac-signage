@@ -59,6 +59,12 @@
 			'<i class="sh sh-sq1"></i><i class="sh sh-sq2"></i></div>';
 	}
 
+	// "Name ’YY, Major" on one line, or the citation written out (for couples)
+	function cite(o) {
+		if (o.citation) return esc(o.citation);
+		return nameYear(o.name, o.year) + (o.major ? ', ' + esc(o.major) : '');
+	}
+
 	// The last name and class year stay together on one line
 	function nameYear(name, year) {
 		var w = String(name || '').split(' '), last = w.pop();
@@ -90,16 +96,18 @@
 		}
 
 		// Alumni spotlights: the circle stays, the person changes
-		if (sp && sp.items.length) {
+		// A spotlight waits off screen until it has a photo
+		var spItems = sp ? sp.items.filter(function (o) { return o.photo && o.photo.src; }) : [];
+		if (spItems.length) {
 			nav.push(['spotlights', sp.nav]);
-			chapter('spotlights', 'white', circle(sp.items.map(function (o) { return o.photo; }), 'sp-photo') +
-				sp.items.map(function (o, i) {
+			chapter('spotlights', 'white', circle(spItems.map(function (o) { return o.photo; }), 'sp-photo') +
+				spItems.map(function (o, i) {
 					add('spotlights', i, o.seconds || sp.seconds, 'white');
 					return '<article class="full slide" data-i="' + i + '" aria-label="Alumni Spotlight: ' + esc(o.name) + '">' +
 						'<div class="col sp-text">' +
-							'<h2 class="d display rise">' + nameYear(o.name, o.year) + '</h2>' +
-							(o.major ? '<p class="body sp-major rise r2">' + esc(o.major) + '</p>' : '') +
-							(o.honor ? '<p class="d sp-honor rise r2">' + esc(o.honor) + '</p>' : '') +
+							((o.eyebrow || sp.eyebrow) ? '<p class="d sp-kicker rise">' + esc(o.eyebrow || sp.eyebrow) + '</p>' : '') +
+							(o.honor ? '<h2 class="d sp-head rise">' + esc(o.honor) + '</h2>' : '') +
+							'<p class="d sp-cite rise r2">' + cite(o) + '</p>' +
 							(o.text ? '<p class="body sp-body rise r3">' + esc(o.text) + '</p>' : '') +
 							cta(o.qr, 'rise r5') +
 						'</div></article>';
@@ -183,6 +191,7 @@
 				return '<li data-ch="' + c[0] + '">' + esc(c[1]) + '<i class="bar"></i><i class="fill"></i></li>';
 			}).join('') + '</ul></div>' + html;
 
+		fitSpotlights();
 		cur = -1;
 		var start = 0, at = params.get('scene');
 		if (at) {   // ?scene=timeline or ?scene=timeline:5 (or a number)
@@ -191,6 +200,15 @@
 			if (/^\d+$/.test(at)) start = Math.min(+at, scenes.length - 1);
 		}
 		show(start);
+	}
+
+	// A long spotlight steps its name down to the title size so everything fits the column
+	function fitSpotlights() {
+		$$('.sp-text').forEach(function (col) {
+			function h() { var k = col.children, z = k[k.length - 1]; return z.offsetTop + z.offsetHeight - k[0].offsetTop; }
+			if (h() > col.offsetHeight) col.classList.add('tight');
+			if (h() > col.offsetHeight) col.classList.add('tighter');
+		});
 	}
 
 	/* ---------- Loading just ahead ---------- */
