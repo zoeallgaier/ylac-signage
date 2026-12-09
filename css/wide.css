@@ -126,6 +126,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .sp-head { margin-top: 40px; font-size: 150px; line-height: .98; }
 .sp-cite { margin-top: 48px; font-size: 68px; line-height: 1.2; }
 .sp-year { white-space: nowrap; }
+/* Until a photo comes in: the alum's initials on UVU Green */
+.pic.ph { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #185C33; color: #FFFFFF; font-size: 420px; line-height: 1360px; text-align: center; -webkit-animation: none; animation: none; }
 .sp-body { margin-top: 40px; }
 .sp-text .cta { margin-top: 96px; }
 .sp-text > * { -webkit-flex-shrink: 0; flex-shrink: 0; }

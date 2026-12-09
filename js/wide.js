@@ -52,7 +52,10 @@
 
 	// One frame per chapter, one stacked photo per slide
 	function pics(list) {
-		return list.map(function (o, i) { return o ? img(o.src, o.alt, 'class="pic" data-i="' + i + '"') : ''; }).join('');
+		return list.map(function (o, i) {
+			if (o && o.initials) return '<div class="pic ph" data-i="' + i + '" aria-hidden="true"><span class="d">' + esc(o.initials) + '</span></div>';
+			return o ? img(o.src, o.alt, 'class="pic" data-i="' + i + '"') : '';
+		}).join('');
 	}
 	function circle(list, cls) {
 		return '<div class="circle ' + cls + '"><i class="sh sh-hatch"></i><div class="frame">' + pics(list) + '</div>' +
@@ -63,6 +66,10 @@
 	function cite(o) {
 		if (o.citation) return esc(o.citation);
 		return nameYear(o.name, o.year) + (o.major ? ', ' + esc(o.major) : '');
+	}
+
+	function initials(name) {
+		return String(name || '').split(' ').filter(function (w) { return /^[A-Z]/.test(w); }).map(function (w) { return w.charAt(0); }).join('').slice(0, 3);
 	}
 
 	// The last name and class year stay together on one line
@@ -96,11 +103,11 @@
 		}
 
 		// Alumni spotlights: the circle stays, the person changes
-		// A spotlight waits off screen until it has a photo
-		var spItems = sp ? sp.items.filter(function (o) { return o.photo && o.photo.src; }) : [];
+		// A spotlight without a photo yet shows the alum's initials in the circle
+		var spItems = sp ? sp.items : [];
 		if (spItems.length) {
 			nav.push(['spotlights', sp.nav]);
-			chapter('spotlights', 'white', circle(spItems.map(function (o) { return o.photo; }), 'sp-photo') +
+			chapter('spotlights', 'white', circle(spItems.map(function (o) { return o.photo && o.photo.src ? o.photo : { initials: initials(o.name) }; }), 'sp-photo') +
 				spItems.map(function (o, i) {
 					add('spotlights', i, o.seconds || sp.seconds, 'white');
 					return '<article class="full slide" data-i="' + i + '" aria-label="Alumni Spotlight: ' + esc(o.name) + '">' +
