@@ -50,9 +50,12 @@
         "major": "Business Management",
         "honor": "From Viral Videos to Sold-Out Shows",
         "text": "Shaun turned the everyday humor of The Johnson Files, the comedy channel he created with his wife, Nicole, into a career performing stand-up and improv across the country.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-shaun-johnson.jpg",
+          "alt": "Shaun Johnson speaking into a microphone on stage"
+        },
         "qr": null,
-        "_note": "Hidden until a photo is added."
+        "_note": "Photo is from the 2026 Working Parents Conference; Zoe to confirm it is Shaun."
       },
       {
         "name": "Kiana McAllister",

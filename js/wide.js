@@ -106,7 +106,7 @@
 					return '<article class="full slide" data-i="' + i + '" aria-label="Alumni Spotlight: ' + esc(o.name) + '">' +
 						'<div class="col sp-text">' +
 							((o.eyebrow || sp.eyebrow) ? '<p class="d sp-kicker rise">' + esc(o.eyebrow || sp.eyebrow) + '</p>' : '') +
-							(o.honor ? '<h2 class="d sp-head rise">' + esc(o.honor) + '</h2>' : '') +
+							(o.honor ? '<h2 class="d sp-head rise">' + esc(o.honor).replace(/(\S+-\S+)/g, '<span class="sp-year">$1</span>') + '</h2>' : '') +
 							'<p class="d sp-cite rise r2">' + cite(o) + '</p>' +
 							(o.text ? '<p class="body sp-body rise r3">' + esc(o.text) + '</p>' : '') +
 							cta(o.qr, 'rise r5') +
