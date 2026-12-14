@@ -40,9 +40,12 @@
         "major": "Business Management",
         "honor": "From UVU Sprinter to Winter Olympian",
         "text": "Akwasi traded his track spikes for a skeleton sled and made history in 2018 as Ghana’s first Olympic skeleton athlete.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-akwasi-frimpong.jpg",
+          "alt": "Akwasi Frimpong in a suit holding his skeleton helmet"
+        },
         "qr": null,
-        "_note": "Shows initials until a photo is added."
+        "_note": "Photo from Zoe, Dec. 14, 2026."
       },
       {
         "name": "Shaun Johnson",
@@ -116,9 +119,12 @@
         "major": "Political Science",
         "honor": "From a UVU Scholarship to a Seat in Parliament",
         "text": "Macote interned at the United Nations while studying at UVU. Back home in Guinea-Bissau, he worked to improve public education and strengthen the economy.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-macote-ambrozio.jpg",
+          "alt": "Macote Ambrozio wearing a sash in the Guinea-Bissau parliament"
+        },
         "qr": null,
-        "_note": "Shows initials until a photo is added."
+        "_note": "Photo from Zoe, Dec. 14, 2026."
       },
       {
         "name": "Kenidee Cragun",
@@ -126,9 +132,12 @@
         "major": "Exercise Science",
         "honor": "From UVU Dance Team to the Delta Center",
         "text": "Kenidee won six national titles with the Wolverines. Now she brings that same energy to game nights for the Utah Jazz and Utah Mammoth.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-kenidee-cragun.jpg",
+          "alt": "Kenidee Cragun in a Utah Jazz dance team uniform"
+        },
         "qr": null,
-        "_note": "Shows initials until a photo is added."
+        "_note": "Photo from Zoe, Dec. 14, 2026."
       },
       {
         "name": "Julie Hafen",
@@ -136,23 +145,16 @@
         "major": "Aviation Science",
         "honor": "From a Seat in Class to the Pilot’s Seat",
         "text": "Julie took her first UVU aviation class before she’d ever boarded a plane. As president of UVU’s Aviation Alumni Chapter, she helped connect aspiring pilots with industry mentors.",
-        "photo": null,
+        "photo": {
+          "src": "assets/img/wide/spot-julie-hafen.jpg",
+          "alt": "Julie Hafen in her pilot uniform in front of a Delta jet"
+        },
         "qr": {
           "label": "Read Julie’s Story",
           "url": "https://www.uvu.edu/aviation/flyuvu/alumni-julie-hafen.html",
           "short": "uvu.edu/aviation"
         },
-        "_note": "Shows initials until a photo is added."
-      },
-      {
-        "name": "Dez Walker",
-        "year": "’24",
-        "major": "Theatre Arts",
-        "honor": "From UVU to Hale Center Theater",
-        "text": "Dez has taken the Hale stage in A Christmas Carol, Once on This Island, and more. The curtain’s just gone up on his theatre career.",
-        "photo": null,
-        "qr": null,
-        "_note": "Shows initials until a photo is added. Waiting for Dez’s permission."
+        "_note": "Photo from Zoe, Dec. 14, 2026."
       }
     ]
   },
