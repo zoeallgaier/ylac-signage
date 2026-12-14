@@ -155,6 +155,19 @@
           "short": "uvu.edu/aviation"
         },
         "_note": "Photo from Zoe, Dec. 14, 2026."
+      },
+      {
+        "name": "Dez Walker",
+        "year": "’24",
+        "major": "Theatre Arts",
+        "honor": "From UVU to Hale Center Theater",
+        "text": "Dez has taken the Hale stage in A Christmas Carol, Once on This Island, and more. The curtain’s just gone up on his theatre career.",
+        "photo": {
+          "src": "assets/img/wide/spot-dez-walker.jpg",
+          "alt": "Dez Walker smiling in an armchair in a theater"
+        },
+        "qr": null,
+        "_note": "Photo from Zoe, Dec. 14, 2026 (video still)."
       }
     ]
   },
